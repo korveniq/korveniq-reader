@@ -1,6 +1,6 @@
 # Korveniq Reader — Web-Based Read-Aloud Library (Russian & English)
 
-> Built end-to-end with **[Korveniq CLI](https://ai.korveniq.com/en/cli)** — an AI coding agent that planned, wrote and tested this project from a plain-language brief.
+> Built end-to-end with **[Korveniq CLI](https://ai.korveniq.com/en/cli)**. The first working version came from **a single prompt in 28 minutes**; the rest of the features were added in follow-up prompts.
 
 A modern, full-featured web application built with **React**, **Node.js (Express)**, **SQLite**, native **Web Speech API**, and optional **Studio Neural TTS** (OpenAI, ElevenLabs, Yandex SpeechKit). It supports uploading and reading books in **PDF, EPUB, FB2, TXT, and DOCX** formats on desktop and mobile, with real-time text synchronization and sentence highlighting.
 
@@ -111,7 +111,12 @@ data/, uploads/    created at runtime, not committed
 
 ## 🤖 About Korveniq CLI
 
-The whole project — server, React client, auth, multi-format parsing, OCR, TTS integrations, PWA and tests — was produced by **Korveniq CLI** in a few sessions, with the developer giving goals in plain language and reviewing the result. Learn more: https://ai.korveniq.com/en/cli
+This project was written by **Korveniq CLI**, an AI coding agent, from plain-language prompts:
+
+1. **One prompt, 28 minutes** — the first working version: React + Express + SQLite app, PDF upload, read-aloud with sentence highlighting, library with progress.
+2. **Follow-up prompts** — accounts and personal libraries, EPUB / FB2 / TXT / DOCX, OCR for scanned PDFs, studio TTS voices, PWA, tests and docs.
+
+The developer described the goals and reviewed the result; the agent planned the work, wrote the code, ran the build and tests, and reported what was and wasn’t done. Learn more: https://ai.korveniq.com/en/cli
 
 ---
 
