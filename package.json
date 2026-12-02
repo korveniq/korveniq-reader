@@ -1,0 +1,47 @@
+{
+  "name": "korveniq-reader",
+  "version": "1.0.0",
+  "description": "Read-aloud web library for Russian and English books (PDF, EPUB, FB2, TXT, DOCX) with sentence highlighting, OCR and optional studio TTS. Built with Korveniq CLI.",
+  "scripts": {
+    "setup": "npm install && npm --prefix client install && npm run build",
+    "start": "node server/index.js",
+    "dev:server": "node --watch server/index.js",
+    "build": "npm --prefix client run build",
+    "test": "node test_product_units.js"
+  },
+  "keywords": [
+    "reader",
+    "text-to-speech",
+    "tts",
+    "pdf",
+    "epub",
+    "ocr",
+    "react",
+    "express",
+    "pwa"
+  ],
+  "author": "Korveniq",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "@vitalets/google-translate-api": "^9.2.1",
+    "bcryptjs": "^3.0.3",
+    "better-sqlite3": "^13.2.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "epub2": "^3.0.2",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "helmet": "^8.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "mammoth": "^1.13.0",
+    "multer": "^2.5.0",
+    "pdf-parse": "^2.4.5",
+    "tesseract.js": "^7.0.0",
+    "uuid": "^14.0.3",
+    "workbox-window": "^7.4.1"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

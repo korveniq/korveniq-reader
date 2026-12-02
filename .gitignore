@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+client/node_modules/
+
+# Build output (run `npm run build`)
+client/dist/
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+
+# Local data: user database, JWT secret, caches
+data/
+uploads/
+
+# OCR language files (tesseract.js downloads them on first use)
+*.traineddata
+
+# Logs and scratch files
+*.log
+tmp/
+.DS_Store

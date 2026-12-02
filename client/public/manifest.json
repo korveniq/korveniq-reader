@@ -1,0 +1,24 @@
+{
+  "short_name": "Korveniq Reader",
+  "name": "Korveniq Bilingual Reader & Library",
+  "description": "Read and listen aloud to PDF, EPUB, FB2, TXT, DOCX books in Russian and English",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4f46e5",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon-192.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.svg",
+      "type": "image/svg+xml",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ]
+}
