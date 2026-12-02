@@ -111,7 +111,21 @@ data/, uploads/    created at runtime, not committed
 
 ## 🤖 About Korveniq CLI
 
-This project was written by **Korveniq CLI**, an AI coding agent, from plain-language prompts:
+This project was written by **Korveniq CLI**, an AI coding agent, from plain-language prompts.
+
+### The original prompt
+
+This is the exact first prompt, unedited — typos included:
+
+```text
+create an application web based, which will have upload of pdf in russian and english,
+get a library of boooks for users  will be available for mobile desktop and will read
+aloud the given pdf(or anything from library), ask as many questions as you wish to
+complete the tasks
+```
+
+### What came out of it
+
 
 1. **One prompt, 28 minutes** — the first working version: React + Express + SQLite app, PDF upload, read-aloud with sentence highlighting, library with progress.
 2. **Follow-up prompts** — accounts and personal libraries, EPUB / FB2 / TXT / DOCX, OCR for scanned PDFs, studio TTS voices, PWA, tests and docs.
